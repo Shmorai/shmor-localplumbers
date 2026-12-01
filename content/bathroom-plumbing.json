@@ -43,6 +43,10 @@
     {
       "h2": "Getting comparable quotes",
       "html": "<ul><li>Share the same drawings or list of fittings with every plumber.</li><li>Ask what's included: removal of old fittings, making good, tiling, electrics, waste disposal.</li><li>Check who supplies the fittings, and who is responsible if a part is faulty.</li><li>Agree a payment schedule tied to stages of work, not a large upfront payment.</li></ul>"
+    },
+    {
+      "h2": "Checking a bathroom plumber in the UK",
+      "html": "<p>WaterSafe describes itself as a free online directory and national accreditation body for competent and qualified plumbers, covering England, Scotland, Wales and Northern Ireland. It says approved contractors are vetted, insured and qualified, should hold at least an NVQ Level 2 in plumbing (or equivalent) plus a recognised Water Fittings Regulations qualification, and issue a <strong>Certificate of Compliance</strong> confirming that the work meets legal requirements.</p><p>WaterSafe's page does not say which bathroom jobs need prior notice to your water supplier, so ask your plumber, or your water company, about your specific job before work starts. If gas appliances or a boiler are involved, the engineer must be on the Gas Safe Register, so see our <a href=\"/boiler-repair/\">boiler repair</a> guide. Ask for the certificate in writing and keep it with your home records.</p>"
     }
   ],
   "faqs": [
@@ -53,6 +57,14 @@
     {
       "q": "Can I buy my own fittings?",
       "a": "Often, yes, but agree it with your plumber first. Some won't guarantee work with customer-supplied parts."
+    },
+    {
+      "q": "What should I ask a bathroom plumber to give me when the job is finished?",
+      "a": "Ask for a Certificate of Compliance if they are a WaterSafe approved plumber, as WaterSafe says its members issue one, plus the paperwork for any appliance you had fitted."
+    },
+    {
+      "q": "How do I check a plumber is approved?",
+      "a": "Search the WaterSafe register at watersafe.org.uk. Gas work needs a Gas Safe registered engineer, which you check separately at gassaferegister.co.uk."
     }
   ],
   "related": [
@@ -67,6 +79,6 @@
     "bathroom remodel",
     "bathroom fitter"
   ],
-  "updated": "2026-10-14",
+  "updated": "2026-12-01",
   "cardText": "New bathrooms, showers and kitchens involve more than fitting taps."
 }

@@ -1,0 +1,84 @@
+{
+  "updated": "2026-12-01",
+  "date": "2026-12-01",
+  "type": "post",
+  "slug": "blog/boiler-pressure-low-what-to-do",
+  "title": "Boiler Pressure Low? What to Do Before You Call",
+  "description": "Boiler pressure low? What the gauge should read, how to top up with a filling loop, and when a repeated drop means you need a Gas Safe engineer.",
+  "h1": "Boiler pressure low: what the gauge should read and what to do next",
+  "eyebrow": "Heating · UK homes",
+  "intro": "A combi or sealed-system boiler that suddenly stops heating the house is very often just short of water pressure. Topping it up is a job many manufacturers describe in their own advice, but a pressure that keeps falling is a symptom, not a fix. This guide explains the usual numbers, the steps manufacturers give, and the signs that mean you should stop and call a professional.",
+  "cardText": "What normal boiler pressure looks like, how to repressurise safely, and when low pressure needs a Gas Safe engineer.",
+  "keywords": [
+    "boiler pressure low",
+    "how to repressurise a boiler",
+    "boiler losing pressure",
+    "boiler filling loop",
+    "what should boiler pressure be",
+    "boiler pressure too low no heating",
+    "combi boiler pressure drop",
+    "boiler pressure gauge reading",
+    "gas safe engineer low pressure",
+    "boiler keeps losing pressure"
+  ],
+  "sections": [
+    {
+      "h2": "What should boiler pressure be?",
+      "html": "<p>Manufacturers give slightly different figures, so check your own boiler manual. Vaillant says the pressure is typically around <strong>1.5 bar</strong> when the heating system is cold, and that the manual shows the recommended range, usually marked by two lines on the gauge. Viessmann describes about <strong>1 bar</strong> with the boiler off and roughly <strong>1 to 2 bar</strong> while the heating is running, on a gauge that reads from 0 to 4 bar.</p><p>If the needle sits below the marked range, or the boiler shows a low-pressure fault and shuts down, the system needs water or a closer look.</p>"
+    },
+    {
+      "h2": "Why does boiler pressure drop?",
+      "html": "<p>Viessmann lists two common causes. The first is a <strong>leak</strong>, which can be slow and hard to spot: look for drips or puddles around the boiler, damp at radiator valves, rust on radiators, or damp walls and floors near pipework. The second is <strong>recently bled radiators</strong>, because the air you released has to be replaced by water. If you have just bled a radiator, a small top-up is normal.</p><p>Vaillant adds that leaks are the most common cause of low pressure, with signs that include damp spots, rust marks around radiators, flaking wallpaper and bubbling skirting boards.</p>"
+    },
+    {
+      "h2": "How to repressurise a boiler with a filling loop",
+      "html": "<p>Only do this if your boiler manual says homeowners may, and follow its instructions for your model. The steps manufacturers describe are broadly:</p><ol><li><strong>Check for leaks first</strong>, as Viessmann advises.</li><li><strong>Turn the boiler off</strong> and let it cool for at least an hour.</li><li><strong>Connect the filling loop</strong> between the boiler and the mains water valve, or, if your boiler has an internal loop, switch its valve on instead.</li><li><strong>Open the valves carefully</strong> and watch the gauge.</li><li><strong>Stop at about 1.5 bar</strong> (Viessmann's target), then close both valves.</li><li><strong>Turn the boiler back on</strong> and press reset if your model needs it, then disconnect and store the loop.</li></ol><p>Vaillant adds one safety rule: if the gauge does not rise, close the filling loop immediately and call a Gas Safe registered engineer. If pressure goes above the recommended level, bleed a radiator to release some water.</p>"
+    },
+    {
+      "h2": "When low boiler pressure means call a Gas Safe engineer",
+      "html": "<p>Stop and call a professional if:</p><ul><li>the pressure <strong>does not rise</strong> when you top up;</li><li>it <strong>drops again</strong> after you repressurise, or you keep having to add water, which Viessmann says could be a sign of a leak elsewhere;</li><li>you find a <strong>leak</strong>, in which case do not try to raise the pressure yourself;</li><li>pressure is <strong>still too high</strong> after bleeding radiators.</li></ul><p>Vaillant's advice is blunt: never carry out work on a boiler yourself. Anyone working on a gas boiler must be on the Gas Safe Register, so ask to see their ID card and check it at gassaferegister.co.uk. Our <a href=\"/boiler-repair/\">boiler repair guide</a> explains the checks in more detail, and the <a href=\"/plumbers-uk/\">UK plumbers guide</a> covers the registers to look for. A smell of gas or a carbon monoxide alarm is an emergency: see <a href=\"/blog/carbon-monoxide-boiler-water-heater-safety/\">our carbon monoxide safety guide</a>.</p>"
+    },
+    {
+      "h2": "Find someone to look at it",
+      "html": "<p>If you need a heating engineer, use the <a href=\"/find-a-plumber/\">plumber finder</a>, choose the UK and your region, and pick the boiler option. Read <a href=\"/choosing-a-plumber/\">how to choose a plumber</a> and <a href=\"/plumber-costs/\">what affects plumbing costs</a> before you compare quotes. LocalPlumbers is an introduction service: we do not employ, vet or guarantee plumbers, so check Gas Safe registration yourself, and get the scope and price in writing. If the leak is on a pipe outside, our guide on <a href=\"/blog/who-is-responsible-for-water-pipes-uk/\">who is responsible for water pipes</a> may help.</p><p>This article covers UK sealed heating systems. US water heaters and boilers work differently, so follow the manufacturer's manual and use a licensed professional.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What should my boiler pressure be?",
+      "a": "Check your manual. Vaillant says typically around 1.5 bar when cold, and Viessmann says about 1 bar with the boiler off and roughly 1 to 2 bar when running."
+    },
+    {
+      "q": "Can I top up my boiler pressure myself?",
+      "a": "Manufacturers such as Viessmann and Vaillant describe how to use a filling loop, but follow your own boiler manual. If the gauge does not rise, close the loop and call a Gas Safe registered engineer."
+    },
+    {
+      "q": "Why does my boiler keep losing pressure?",
+      "a": "Leaks are the most common cause, according to Vaillant. Viessmann says that needing to add water repeatedly could mean a leak elsewhere in the system, so get an engineer to check it."
+    },
+    {
+      "q": "Does bleeding radiators lower boiler pressure?",
+      "a": "Yes. Viessmann says recently bled radiators can cause a drop, because the released air must be replaced with water."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vaillant: What do I do if my boiler has no pressure?",
+      "url": "https://www.vaillant.co.uk/advice/understanding-heating-technology/boilers/what-do-i-do-if-my-boiler-had-no-pressure/"
+    },
+    {
+      "title": "Viessmann: What to do if your boiler pressure is too low",
+      "url": "https://www.viessmann.co.uk/heating-advice/what-to-do-if-your-boiler-pressure-is-too-low"
+    },
+    {
+      "title": "Gas Safe Register: find and check an engineer",
+      "url": "https://www.gassaferegister.co.uk/"
+    }
+  ],
+  "image": {
+    "src": "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39",
+    "alt": "Black and grey metal heating pipes",
+    "credit": "Compagnons",
+    "creditUrl": "https://unsplash.com/@sigmund"
+  }
+}
