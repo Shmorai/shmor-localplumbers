@@ -77,6 +77,10 @@
     "plumber florida",
     "plumber new york"
   ],
-  "updated": "2026-10-14",
-  "cardText": "Plumbing in the US is regulated close to home, by your state and sometimes your city or county."
+  "updated": "2026-12-02",
+  "cardText": "Plumbing in the US is regulated close to home, by your state and sometimes your city or county.",
+  "partners": [
+    "rk52910-home"
+  ],
+  "partnersTitle": "Plumbing supplies in the US"
 }

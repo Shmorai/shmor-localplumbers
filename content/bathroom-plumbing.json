@@ -42,7 +42,11 @@
     },
     {
       "h2": "Getting comparable quotes",
-      "html": "<ul><li>Share the same drawings or list of fittings with every plumber.</li><li>Ask what's included: removal of old fittings, making good, tiling, electrics, waste disposal.</li><li>Check who supplies the fittings, and who is responsible if a part is faulty.</li><li>Agree a payment schedule tied to stages of work, not a large upfront payment.</li></ul>"
+      "html": "<ul><li>Share the same drawings or list of fittings with every plumber.</li><li>Ask what's included: removal of old fittings, making good, tiling, electrics, waste disposal.</li><li>Check who supplies the fittings, and who is responsible if a part is faulty.</li><li>Agree a payment schedule tied to stages of work, not a large upfront payment.</li></ul><p>In the US, if you are choosing the fixtures yourself, online stores such as [[link:rk52910-home|Easy Plumbing]] sell taps, toilets, showers and parts. Agree the exact models with your plumber before you order.</p>"
+    },
+    {
+      "h2": "For US readers: under-sink water filters",
+      "html": "<p>A plumber can fit an under-sink filter or a reverse osmosis system while working on your kitchen or bathroom. Check which contaminants the system is certified to reduce (look for NSF/ANSI certification), whether it needs its own faucet or a drain connection, and how often the cartridges need replacing.</p><p>[[link:rk53950-filters|Waterdrop]] sells water filters, under-sink and reverse osmosis systems through its US store.</p>[[button:rk53950-filters|See Waterdrop filters (US)]]"
     },
     {
       "h2": "Checking a bathroom plumber in the UK",
@@ -79,6 +83,6 @@
     "bathroom remodel",
     "bathroom fitter"
   ],
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "cardText": "New bathrooms, showers and kitchens involve more than fitting taps."
 }

@@ -1,6 +1,6 @@
 # LocalPlumbers (localplumbers.shmor.ai)
 
-A Shmor marketplace (shared rules in `../../CLAUDE.md`): its own brand, design and SEO. A comparison and introduction site for local plumbers in the **UK and USA**. Visitors **choose their country, then region/nation/state, then the job, before searching**, and get a plan for their area: get introduced (quote partners), check before you book (registers / licences), and guides. Repo: `Shmorai/shmor-localplumbers` (private until launch). Status: **building**, with no referral links yet.
+A Shmor marketplace (shared rules in `../../CLAUDE.md`): its own brand, design and SEO. A comparison and introduction site for local plumbers in the **UK and USA**. Visitors **choose their country, then region/nation/state, then the job, before searching**, and get a plan for their area: get introduced (quote partners), check before you book (registers / licences), and guides. Repo: `Shmorai/shmor-localplumbers`. Status: **live**.
 
 ## Where things are
 | What | Where |
@@ -39,7 +39,12 @@ node tools/serve.js 4007      # preview http://localhost:4007  (preview config "
 After changing `shmor-site.json`, also run `node tools/sync-network.js` in `../../shmor-ai`.
 
 ## Referral links (the money)
-None yet. Likely partners: plumber quote marketplaces and directories that run affiliate/referral programmes, ideally with separate UK and US links. When the user provides links:
+**Rakuten, LocalPlumbers channel (SID 4780182, publisher id viZlAleWBzM)**, added 2026-12-02. Both are **US stores**: copy always says "in the US"/"US readers".
+- **Easy Plumbing** (MID 52910, offer 1898982, 5%): Rakuten standard terms (follow its Policies tab: paid search, coupons). Text links only (no banners for us). Code `rk52910-home` (text link 5, "plumbing supplies"). Not used: SAVE5 / NEWCUST7 coupon links (from 2024, no end date, unverified). Placed: plumbers-usa partner card, water-heater-repair (Comparing quotes), bathroom-plumbing (Getting comparable quotes), blog frozen-pipes-what-to-do (prevention section).
+- **Waterdrop** (MID 53950, offer 1888875, 0-8%): no paid search on its brand or phrase matches, no Google/Bing/Yandex/Facebook/Yahoo ads. Code `rk53950-filters` (text link 3, "hot deals"). Placed: bathroom-plumbing new section "For US readers: under-sink water filters" (link + button).
+- Pending on this SID: Aerostar, Everydrop, Doulton, ARIEL Bath, Walls Panels World, Dream Home Store. Blocked: The Radiator Warehouse.
+
+Still wanted: plumber quote marketplaces. Likely partners: plumber quote marketplaces and directories that run affiliate/referral programmes, ideally with separate UK and US links. When the user provides links:
 1. Add to `shmor-site.json` → `"links"`, using per-region URLs where needed: `"url": { "uk": "<exact link>", "us": "<exact link>" }`, plus `"blurb"` (e.g. "Get free quotes from local plumbers"). Paste URLs exactly as given.
 2. Add `"partners": ["slug"]` to `find-a-plumber.json` (they appear inside step 1 of the plan) and to the job pages; optionally `"fallback": "slug"` so shmor.ai plumbing searches earn before launch.
 3. `node tools/build.js`, sync the master, commit both repos.

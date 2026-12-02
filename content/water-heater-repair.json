@@ -46,7 +46,7 @@
     },
     {
       "h2": "Comparing quotes",
-      "html": "<ul><li>Is the price for the unit, labor, permit, haul-away of the old heater and any code upgrades?</li><li>What warranty comes with the tank or heat exchanger, and with labor?</li><li>Is the unit sized for your household's hot water use?</li><li>Are there utility or government rebates for high-efficiency models? Check your utility and ENERGY STAR.</li></ul>"
+      "html": "<ul><li>Is the price for the unit, labor, permit, haul-away of the old heater and any code upgrades?</li><li>What warranty comes with the tank or heat exchanger, and with labor?</li><li>Is the unit sized for your household's hot water use?</li><li>Are there utility or government rebates for high-efficiency models? Check your utility and ENERGY STAR.</li></ul><p>If your plumber asks you to supply the unit or parts, check the model with them first. US stores such as [[link:rk52910-home|Easy Plumbing]] sell plumbing supplies and fixtures online.</p>"
     }
   ],
   "faqs": [
@@ -76,6 +76,6 @@
     "tankless water heater",
     "no hot water"
   ],
-  "updated": "2026-10-14",
+  "updated": "2026-12-02",
   "cardText": "Most US homes get hot water from a tank or tankless water heater, powered by gas or electricity."
 }
