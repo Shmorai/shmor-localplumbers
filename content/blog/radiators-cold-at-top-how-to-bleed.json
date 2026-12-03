@@ -1,0 +1,80 @@
+{
+  "updated": "2026-12-03",
+  "date": "2026-12-03",
+  "type": "post",
+  "slug": "blog/radiators-cold-at-top-how-to-bleed",
+  "title": "Radiator Cold at the Top? How to Bleed It Safely",
+  "description": "Radiator cold at the top but warm at the bottom? How to bleed a radiator step by step, check boiler pressure afterwards and know when to call a pro.",
+  "h1": "Radiator cold at the top? How to bleed a radiator and when it is not air",
+  "eyebrow": "Heating · UK homes",
+  "intro": "As the weather turns, a radiator that is cold at the top and warm at the bottom is one of the most common heating complaints. Trapped air is the usual cause, and bleeding takes a few minutes. But a radiator that is cold at the bottom, or keeps filling with air, points to something else. Here is how boiler makers Worcester Bosch and Viessmann describe the job, and where to stop and call a professional.",
+  "cardText": "Cold at the top usually means trapped air. How to bleed a radiator, top up boiler pressure and spot sludge or leaks.",
+  "keywords": [
+    "radiator cold at top",
+    "how to bleed a radiator",
+    "radiator cold at the top warm at the bottom",
+    "radiator not heating up",
+    "bleed radiator without key",
+    "radiator cold at bottom sludge",
+    "boiler pressure after bleeding radiators",
+    "radiator gurgling noise",
+    "radiator cold spots",
+    "how often to bleed radiators"
+  ],
+  "sections": [
+    {
+      "h2": "Why is my radiator cold at the top?",
+      "html": "<p>Worcester Bosch explains that it is normal for air to build up in radiators over time, which makes some areas colder than others. You can usually tell a radiator needs bleeding because it is <strong>colder at the top than at the bottom</strong>. Viessmann adds that air cannot carry heat the way water does, so trapped air rises to the top and hot water can only reach part of the way up. Other signs are a radiator that takes a long time to heat up or gurgling noises when the heating comes on.</p><p>Viessmann suggests bleeding at the start of each winter, when you turn the heating on for the first time in months, and repeating the job once a year.</p>"
+    },
+    {
+      "h2": "What you need to bleed a radiator",
+      "html": "<ul><li>A <strong>radiator bleed key</strong> (cheap from hardware shops; Viessmann also has a guide for bleeding without one).</li><li>A <strong>cloth or old towel</strong> and a jug or small tray to catch drips.</li></ul><p>Check your boiler's pressure gauge before you start, as bleeding lets water out and can reduce system pressure. Our guide on <a href=\"/blog/boiler-pressure-low-what-to-do/\">low boiler pressure</a> explains the usual readings and how to top up.</p>"
+    },
+    {
+      "h2": "How to bleed a radiator step by step",
+      "html": "<p>These steps follow Worcester Bosch and Viessmann:</p><ol><li><strong>Turn the heating on</strong> and check which radiators have cold patches at the top.</li><li><strong>Turn the heating off</strong> and wait for the radiators to cool.</li><li>Hold the cloth under the <strong>bleed valve</strong> at the top of the radiator and insert the key.</li><li>Turn the key <strong>slowly anti-clockwise</strong>. You will hear a hiss as air escapes, and some water may follow.</li><li>When water begins to flow steadily, <strong>close the valve</strong> by turning clockwise.</li><li>Mop up, then repeat on other affected radiators. Viessmann suggests starting with the one <strong>furthest from the boiler</strong>, which is likely to hold the most air.</li><li>Switch the heating back on and check the treated radiators are warm all over.</li></ol>"
+    },
+    {
+      "h2": "Check boiler pressure afterwards",
+      "html": "<p>Worcester Bosch reminds you to top up the boiler pressure after bleeding, because pressure can be lost during the job. The right figure depends on your boiler, so check its manual; our <a href=\"/blog/boiler-pressure-low-what-to-do/\">boiler pressure guide</a> gives manufacturers' typical ranges. If the pressure keeps dropping after you top it up, the system may have a leak, so stop and get it checked.</p>"
+    },
+    {
+      "h2": "Cold at the bottom, or cold spots keep returning?",
+      "html": "<p>Worcester Bosch says the other way round (<strong>cold at the bottom and hot at the top</strong>) can mean sludge has built up in the radiator, and the system may need cleaning. Viessmann notes that regular cold spots may not be trapped air at all: dirt and rust can build up over time, and cold spots can also suggest a leak, so look around the boiler and under radiators for signs of water.</p><p>Sludge, repeated air or falling pressure are jobs for a qualified heating engineer. For gas boilers, use someone on the <a href=\"https://www.gassaferegister.co.uk/\" rel=\"noopener\">Gas Safe Register</a>, check their ID card, and get the price in writing. Our <a href=\"/choosing-a-plumber/\">guide to choosing a plumber</a> and <a href=\"/boiler-repair/\">boiler repair page</a> can help you compare options, and you can <a href=\"/find-a-plumber/\">pick your region and job</a> to get started. LocalPlumbers is an introduction service and does not employ or vet plumbers.</p><p>This article covers UK wet central heating systems. US homes often use different systems, so follow the manufacturer's manual and use a licensed professional.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How often should I bleed my radiators?",
+      "a": "Viessmann suggests doing it at the start of every winter when you first turn the heating on, then yearly, plus whenever you notice cold spots at the top of a radiator."
+    },
+    {
+      "q": "Why is my radiator cold at the bottom?",
+      "a": "Worcester Bosch says a radiator that is cold at the bottom and hot at the top could have sludge built up inside, and the system may need cleaning. Bleeding will not fix this, so call a heating engineer."
+    },
+    {
+      "q": "Do I need to turn the heating off before bleeding?",
+      "a": "Yes. Both Worcester Bosch and Viessmann say to switch the heating off and let the radiators cool before you open the bleed valve."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Worcester Bosch: How to bleed a radiator",
+      "url": "https://www.worcester-bosch.co.uk/support/troubleshooting/faqs/all-faqs/how-to-bleed-a-radiator"
+    },
+    {
+      "title": "Viessmann UK: How to bleed a radiator",
+      "url": "https://www.viessmann.co.uk/heating-advice/how-to-bleed-a-radiator"
+    },
+    {
+      "title": "Gas Safe Register",
+      "url": "https://www.gassaferegister.co.uk/"
+    }
+  ],
+  "image": {
+    "src": "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39",
+    "alt": "Black and grey metal heating pipes",
+    "credit": "Compagnons",
+    "creditUrl": "https://unsplash.com/@sigmund"
+  }
+}
