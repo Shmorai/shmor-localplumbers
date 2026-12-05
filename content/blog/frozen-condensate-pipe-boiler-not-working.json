@@ -1,0 +1,80 @@
+{
+  "updated": "2026-12-05",
+  "date": "2026-12-05",
+  "type": "post",
+  "slug": "blog/frozen-condensate-pipe-boiler-not-working",
+  "title": "Frozen Condensate Pipe: How to Thaw It Safely",
+  "description": "Boiler off in freezing weather? How to spot and thaw a frozen condensate pipe safely, stop it freezing again and know when to call a Gas Safe engineer.",
+  "h1": "Frozen condensate pipe: how to thaw it safely and stop it happening again",
+  "eyebrow": "Winter boiler problems · UK",
+  "intro": "When temperatures drop, one of the most common reasons a modern condensing boiler stops working is a frozen condensate pipe. The fix is often simple and takes minutes, but there is one thing you should not do: pour boiling water over it. Here is how to recognise the problem, thaw the pipe safely and reduce the chance of it freezing again.",
+  "cardText": "Boiler off in the cold? A frozen condensate pipe is a common cause. Thaw it with warm water, then insulate it.",
+  "keywords": [
+    "frozen condensate pipe",
+    "boiler condensate pipe frozen",
+    "how to thaw condensate pipe",
+    "boiler not working cold weather",
+    "boiler fault f28",
+    "boiler fault f29",
+    "boiler lockout frozen pipe",
+    "insulate condensate pipe",
+    "condensate pipe freezing prevention",
+    "boiler stopped working winter uk"
+  ],
+  "sections": [
+    {
+      "h2": "Signs of a frozen condensate pipe",
+      "html": "<p>A condensing boiler makes acidic water as it runs, and a plastic <strong>condensate pipe</strong> carries it to a drain. In freezing weather the water in the pipe, usually the exposed outside run, can turn to ice and block it. Vaillant lists these signs: a fault code (F28 or F29 on its boilers), no heating or hot water in cold weather, gurgling or bubbling from the boiler or pipe, and visible ice on the external pipe. Other makes use different codes, so check your manual.</p><p>Other faults such as low pressure can also stop a boiler, so rule them out too; see <a href=\"/blog/boiler-pressure-low-what-to-do/\">what to do if boiler pressure is low</a>.</p>"
+    },
+    {
+      "h2": "Check it is the condensate pipe first",
+      "html": "<ul><li>Look at the pipe leaving the boiler and running outside to a drain or soil stack. It usually freezes at its most exposed point, often the end or a bend.</li><li>Look for ice, or a pipe that looks blocked or swollen with frost.</li><li>Note the boiler's fault code so you can describe the problem if you call an engineer.</li></ul><p>If you smell gas, suspect carbon monoxide or see damage to the boiler, stop and follow the safety steps in our <a href=\"/blog/carbon-monoxide-boiler-water-heater-safety/\">carbon monoxide safety guide</a>. In the UK, the National Gas Emergency number is 0800 111 999.</p>"
+    },
+    {
+      "h2": "How to thaw it safely: warm water, not boiling",
+      "html": "<p>Vaillant's advice is to pour <strong>warm water</strong> along the affected section with a jug or watering can until the ice clears or the pipe drains. It warns against boiling water from a kettle because it can damage or crack the pipe. A hot water bottle held against the pipe can also help. Take care on icy ground and steps.</p><p>Once the pipe is clear, follow your boiler manual's reset procedure before restarting it. If the boiler does not restart, or the pipe is inside a wall, loft or somewhere hard to reach, leave it to a professional.</p>"
+    },
+    {
+      "h2": "How to stop it freezing again",
+      "html": "<ul><li><strong>Insulate the exposed run</strong> with pipe insulation (lagging) from a DIY store. Make sure water is flowing freely before you fit it, then measure, cut and fit it around the pipe.</li><li><strong>Keep the heating on a timer</strong> during cold spells, especially if you are away, because pipes are more likely to freeze when the heating is unused.</li><li>Ask an engineer whether the pipe route can be improved if it keeps freezing. Changing a pipe layout is work for a competent professional.</li></ul><p>Preventing frozen pipes elsewhere in the house is covered in <a href=\"/blog/frozen-pipes-what-to-do/\">what to do about frozen pipes</a>.</p>"
+    },
+    {
+      "h2": "When to call a Gas Safe engineer or plumber",
+      "html": "<p>If the pipe keeps freezing despite insulation, the boiler still will not start, or you are unsure what you are looking at, Vaillant advises contacting a registered Gas Safe engineer. Anything involving the boiler's gas side or internal parts is gas work and must be done by a registered engineer. Check the engineer's licence on the Gas Safe Register before they start, and see our <a href=\"/boiler-repair/\">boiler repair page</a> for what to check. You can also <a href=\"/find-a-plumber/\">pick your country and region</a> to start comparing options.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use boiling water on a frozen condensate pipe?",
+      "a": "No. Vaillant warns that boiling water from a kettle can damage or crack the pipe. Use warm water, or hold a hot water bottle against it."
+    },
+    {
+      "q": "Do I need a Gas Safe engineer to thaw a condensate pipe?",
+      "a": "Thawing an outside pipe with warm water is not gas work. If the pipe keeps freezing or the boiler will not restart, Vaillant advises contacting a registered Gas Safe engineer."
+    },
+    {
+      "q": "Why does the condensate pipe freeze?",
+      "a": "A condensing boiler produces water that drains through a plastic pipe. Where that pipe runs outside, the water inside can freeze in very cold weather and block the flow."
+    },
+    {
+      "q": "What fault code shows a frozen condensate pipe?",
+      "a": "On Vaillant boilers it is F28 or F29. Other manufacturers use different codes, so check your boiler manual."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vaillant: Getting ready for winter, your condensate pipe",
+      "url": "https://www.vaillant.co.uk/advice/heating-tips/winter-weather-advice/getting-ready-for-winter-your-condensate-pipe/"
+    },
+    {
+      "title": "Gas Safe Register: find and check an engineer",
+      "url": "https://www.gassaferegister.co.uk/"
+    }
+  ],
+  "image": {
+    "src": "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39",
+    "alt": "Black and grey metal heating pipes",
+    "credit": "Compagnons",
+    "creditUrl": "https://unsplash.com/@sigmund"
+  }
+}
