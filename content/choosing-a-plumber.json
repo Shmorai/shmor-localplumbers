@@ -43,6 +43,10 @@
     {
       "h2": "Red flags",
       "html": "<ul><li>Cold calls or door-knocking offering urgent work.</li><li>Pressure to decide on the spot, or \"today only\" prices.</li><li>Cash-only with no receipt, or a large payment before work starts.</li><li>No landline, address or business details.</li><li>Unwilling to show a registration card or licence number.</li></ul>"
+    },
+    {
+      "h2": "Quotes, deposits and paperwork: what to get in writing",
+      "html": "<p>Before you agree to any job, ask for a written quote that lists the work, the materials, who supplies them, the start and finish dates and what is not included. If the plumber thinks the job may change once pipes are opened up, ask how extra work will be priced and agreed <em>before</em> it is done, not afterwards.</p><ul><li><strong>Deposits:</strong> ask what the deposit covers and when the balance is due. Be cautious about large payments in cash up front.</li><li><strong>Insurance:</strong> ask whether they have public liability insurance, and ask for proof rather than taking it on trust.</li><li><strong>Certificates:</strong> for gas work, ask to see the engineer's ID card and <a href=\"/blog/how-to-check-gas-safe-registered-engineer/\">check them on the Gas Safe Register</a> before work starts. After some jobs you should receive paperwork, so ask what you will be given.</li><li><strong>Guarantees:</strong> get any guarantee on the work or parts in writing, with what it covers and for how long.</li></ul><p>Keep the quote, messages and receipts together. If something goes wrong, a clear paper trail makes it much easier to ask for the work to be put right.</p>"
     }
   ],
   "faqs": [
@@ -53,6 +57,14 @@
     {
       "q": "Do plumbers need a licence in the UK?",
       "a": "There's no general licence for plumbing in the UK, but gas work must be done by a Gas Safe registered engineer, and some water and building work must meet regulations and be certified."
+    },
+    {
+      "q": "Should I get more than one quote from a plumber?",
+      "a": "For anything beyond a simple repair, it is sensible to compare two or three written quotes. Check that each covers the same work and materials, so you are comparing like with like rather than just the headline figure."
+    },
+    {
+      "q": "Does a plumber need to be Gas Safe registered?",
+      "a": "Only for gas work, such as boilers, gas fires and cookers. Anyone working on gas appliances in domestic premises must be a Gas Safe registered engineer, per the HSE. A plumber who only works on water pipes does not need to be."
     }
   ],
   "related": [
@@ -67,6 +79,6 @@
     "licensed plumber",
     "plumber checks"
   ],
-  "updated": "2026-10-14",
+  "updated": "2026-12-08",
   "cardText": "A good plumber is qualified for the job, insured, clear about price and happy to put it in writing."
 }
