@@ -1,0 +1,82 @@
+{
+  "updated": "2026-12-10",
+  "date": "2026-12-10",
+  "type": "post",
+  "slug": "blog/find-hidden-water-leak-water-meter-test",
+  "title": "How to Find a Hidden Water Leak With a Meter Test",
+  "description": "Suspect a hidden water leak? How to run a water meter leak test in the UK and USA, check toilets, narrow down where it is and know when to call a plumber.",
+  "h1": "How to find a hidden water leak with your water meter",
+  "eyebrow": "Leaks · UK & USA",
+  "intro": "A bill that jumps for no reason, a damp patch that keeps coming back or the sound of running water when every tap is off can all point to a hidden leak. The good news is that your water meter can tell you whether you have one, and roughly where, in under an hour of waiting. This guide walks through the meter test used by UK water companies and the US EPA, plus the toilet check that finds many leaks, and explains when it is time to call a plumber.",
+  "cardText": "Suspect a hidden leak? Use your water meter and a toilet dye test to find out, then decide who to call.",
+  "keywords": [
+    "how to find a hidden water leak",
+    "water meter leak test",
+    "check for leak with water meter",
+    "water bill suddenly high leak",
+    "toilet dye test leak",
+    "underground water pipe leak",
+    "water leak test uk",
+    "water meter spinning with taps off",
+    "how to check for a leak in your home",
+    "leak detection plumber",
+    "hidden water leak signs",
+    "fix a leak week"
+  ],
+  "sections": [
+    {
+      "h2": "Signs you may have a hidden leak",
+      "html": "<p>Not every leak drips visibly. Common clues are a water bill or meter reading that rises without any change in how you live, damp or discoloured patches on walls, ceilings or floors, a musty smell, mould, the sound of water running when nothing is in use, or low water pressure. The US Environmental Protection Agency (EPA) says nine percent of homes have leaks wasting 50 gallons or more per day, and that fixing easily corrected leaks can save about 10 percent on a water bill. If you are on a meter, the test below is the quickest way to confirm a suspicion.</p>"
+    },
+    {
+      "h2": "The water meter leak test, step by step",
+      "html": "<p>The exact wording differs by water company or utility, but the idea is the same: use no water, and see whether the meter still moves.</p><ol><li><strong>Stop all water use.</strong> Turn off or pause dishwashers, washing machines and anything that fills, and make sure nobody uses a tap or flushes.</li><li><strong>Let cisterns and tanks finish filling.</strong> United Utilities, a UK water company, suggests waiting 30 minutes before the first reading.</li><li><strong>Read the meter</strong>, including the red digits or dials, and write it down.</li><li><strong>Wait without using any water.</strong> United Utilities advises 3 to 6 hours between readings for its first test; the EPA's version for US homes is two hours. Shorter waits can still show a fast leak, but a slow one needs longer.</li><li><strong>Read again.</strong> If the second reading is higher, you probably have a leak. If it is the same, the water company says there is no leak in your home.</li></ol><p>Check your own water company or utility's page as well, since the recommended wait times vary. If a leak is suspected and your meter moves, the next test narrows it down.</p>"
+    },
+    {
+      "h2": "Is the leak inside the house or underground?",
+      "html": "<p>Repeat the test with your internal stop tap closed (see <a href=\"/blog/find-and-turn-off-stop-tap-stopcock/\">how to find and turn off your stop tap</a>). In the UK, United Utilities explains that if the meter still goes up with the stop tap off, the leak is likely on the underground supply pipe between the property boundary and the pipework inside. If the meter stops, the leak is on the inside pipework or at an appliance.</p><p>In the UK the supply pipe running to your property is usually your responsibility, though this depends on where it runs and who owns it: our guide on <a href=\"/blog/who-is-responsible-for-water-pipes-uk/\">who is responsible for water pipes in the UK</a> explains the usual split. In the USA, responsibility depends on where the utility's line ends and yours begins, so check with your water utility.</p>"
+    },
+    {
+      "h2": "Check the usual suspects: toilets, taps and appliances",
+      "html": "<p>Toilets are among the most common sources. The EPA's dye test: add a few drops of food colouring (food coloring) to the toilet tank, wait 10 minutes without flushing, and if colour appears in the bowl you have a leak. Flush straight afterwards to avoid staining the tank. United Utilities adds that on older toilets you should check whether the overflow pipe is dripping, which means the cistern is faulty.</p><p>Also look for drips from taps, showers, outside taps, overflow pipes, water tanks, under sinks and behind washing machines and dishwashers. The EPA notes that a faucet dripping once per second can waste more than 3,000 gallons a year, so a small drip is worth fixing.</p>"
+    },
+    {
+      "h2": "When to call a plumber, and what about the cost of lost water?",
+      "html": "<p>Many leaks, such as a worn tap washer or a faulty toilet flush valve, are simple jobs. Call a plumber if the leak seems to be behind walls or under floors, if the pipe is underground, or if you see damp or ceilings staining. Turn off the water at the stop tap first if the leak is serious: our guide on <a href=\"/blog/frozen-pipes-what-to-do/\">frozen pipes</a> also covers pipe damage in cold weather. If you are comparing options, see how to <a href=\"/choosing-a-plumber/\">choose a plumber</a> and use the <a href=\"/find-a-plumber/\">area finder</a> for your country and region. In the UK, use a plumber on the WaterSafe register for work on your water supply.</p><p>Some UK water companies may help with the cost of water lost to a leak. United Utilities says that if you have a meter and repair the leak within 6 weeks, you may be entitled to claim, and eligibility varies by company, so ask yours before you start work and keep your receipts.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long should I wait for a water meter leak test?",
+      "a": "It depends on the company. The US EPA uses two hours with no water use; United Utilities suggests 3 to 6 hours between readings in the UK. A longer wait finds slower leaks, so check your supplier's guidance."
+    },
+    {
+      "q": "My meter is moving but I can't see any water. What does that mean?",
+      "a": "It probably means a hidden leak, either inside the house or on the underground supply pipe. Repeat the test with the internal stop tap off to see which, then call a plumber."
+    },
+    {
+      "q": "Do I need a plumber to fix a leaking toilet?",
+      "a": "Not always. A faulty flush valve or fill valve is often a straightforward repair, but if you are unsure, or the leak is elsewhere, get a qualified plumber to look."
+    }
+  ],
+  "sources": [
+    {
+      "title": "United Utilities: How to use your water meter to check for leaks",
+      "url": "https://www.unitedutilities.com/help-and-support/your-water-supply/your-pipes/leakage/perform-a-flow-test/"
+    },
+    {
+      "title": "US EPA WaterSense: Fix a Leak Week",
+      "url": "https://www.epa.gov/watersense/fix-leak-week"
+    },
+    {
+      "title": "WaterSafe: leaks",
+      "url": "https://watersafe.org.uk/leaks"
+    }
+  ],
+  "image": {
+    "src": "https://images.unsplash.com/photo-1694827893591-af9b80361599",
+    "alt": "A pair of copper pipes on a wall",
+    "credit": "Kelsey Todd",
+    "creditUrl": "https://unsplash.com/@sparkledump"
+  }
+}

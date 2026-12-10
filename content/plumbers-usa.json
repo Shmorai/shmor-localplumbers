@@ -48,6 +48,10 @@
     {
       "h2": "Insurance and bonding",
       "html": "<p>Ask for proof of general liability insurance, and workers' compensation if the plumber has employees. Some states and cities also require contractors to be bonded.</p>"
+    },
+    {
+      "h2": "Check for a leak before you call",
+      "html": "<p>If a water bill has jumped, a quick check can tell a plumber what they are dealing with. The US EPA's WaterSense programme suggests noting your meter reading, using no water for two hours, and reading it again: if the number has changed, you probably have a leak. It also suggests a toilet dye test: a few drops of food coloring in the tank, and if color reaches the bowl within 10 minutes, the toilet is leaking. Our guide to <a href=\"/blog/find-hidden-water-leak-water-meter-test/\">finding a hidden leak with your meter</a> walks through both, with a UK version of the test.</p>"
     }
   ],
   "faqs": [
@@ -58,6 +62,14 @@
     {
       "q": "Who pulls the permit, me or the plumber?",
       "a": "Usually the licensed plumber or contractor. Confirm it's included in the estimate."
+    },
+    {
+      "q": "How do I know if I have a leak in my house in the USA?",
+      "a": "The EPA suggests reading your water meter, using no water for two hours and reading it again. If the reading changes, you probably have a leak. A toilet dye test finds another common source."
+    },
+    {
+      "q": "Who is responsible for a leak on the line to my house?",
+      "a": "It depends on where your water utility's responsibility ends and yours begins, which varies by utility and location. Ask your utility before you hire anyone."
     }
   ],
   "related": [
@@ -77,7 +89,7 @@
     "plumber florida",
     "plumber new york"
   ],
-  "updated": "2026-12-02",
+  "updated": "2026-12-10",
   "cardText": "Plumbing in the US is regulated close to home, by your state and sometimes your city or county.",
   "partners": [
     "rk52910-home"
