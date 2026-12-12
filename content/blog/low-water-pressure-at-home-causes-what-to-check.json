@@ -1,0 +1,86 @@
+{
+  "updated": "2026-12-12",
+  "date": "2026-12-12",
+  "type": "post",
+  "slug": "blog/low-water-pressure-at-home-causes-what-to-check",
+  "title": "Low Water Pressure at Home: Causes and Checks",
+  "description": "Low water pressure at home in the UK? Check whether it is your plumbing or the water company, what the 0.7 bar standard means and when to call a plumber.",
+  "h1": "Low water pressure at home: what to check before you call anyone",
+  "eyebrow": "Plumbing · UK",
+  "intro": "A weak shower or a tap that takes forever to fill a kettle can come from three places: your own pipes, the private pipe running to your house, or the water company's network. Working out which one saves you paying a plumber to fix something that is not theirs to fix. This guide covers the quick checks, what the water company is responsible for, the minimum standard for pressure in the UK and when it is time to call a plumber.",
+  "cardText": "Weak taps or shower? Check whether it's your plumbing or the water company, what the 0.7 bar standard means and when to call a plumber.",
+  "keywords": [
+    "low water pressure",
+    "low water pressure at home uk",
+    "weak shower pressure",
+    "why is my water pressure low",
+    "water pressure problem who to call",
+    "minimum water pressure uk",
+    "0.7 bar water pressure",
+    "low water pressure all taps",
+    "low water pressure hot water only",
+    "water company low pressure complaint",
+    "stop tap not fully open",
+    "water pressure plumber"
+  ],
+  "sections": [
+    {
+      "h2": "Is it just one tap, hot water only, or the whole house?",
+      "html": "<p>Where the problem shows up points to the cause.</p><ul><li><strong>One tap or shower only:</strong> usually a blocked aerator or shower head, often from limescale, or a faulty valve or cartridge in that fitting. This is the cheapest kind of fix.</li><li><strong>Hot water only:</strong> look at the boiler, cylinder, shower mixer or pump rather than the mains. Our guide to <a href=\"/blog/boiler-pressure-low-what-to-do/\">low boiler pressure</a> covers a different problem (the heating circuit gauge), so don't confuse the two.</li><li><strong>Cold and hot, whole house:</strong> look at the stop tap, the supply pipe and the water company's supply.</li><li><strong>Neighbours affected too:</strong> points to the wider network, maintenance or high demand.</li></ul><p>Note whether the problem is worse at certain times, such as mornings and evenings when many households use water at once.</p>"
+    },
+    {
+      "h2": "Quick checks you can do yourself",
+      "html": "<ul><li><strong>Check the stop tap is fully open.</strong> A stop tap that has been partly closed after plumbing work is a common cause. Our guide to <a href=\"/blog/find-and-turn-off-stop-tap-stopcock/\">finding and turning off your stop tap</a> shows where to look. Open it gently and fully, and don't force a stiff valve.</li><li><strong>Check any other valves</strong> on the supply, such as an isolation valve under the sink or by the meter.</li><li><strong>Descale or clean the fitting.</strong> Unscrew the tap aerator or shower head and soak it in a descaler suitable for the finish.</li><li><strong>Look for a leak.</strong> Leaks on the supply pipe can lower pressure. Our <a href=\"/blog/find-hidden-water-leak-water-meter-test/\">water meter leak test</a> shows how to check.</li><li><strong>Ask neighbours</strong> or check your water company's website for local faults and planned work.</li></ul><p>Water companies list common causes of low pressure as a burst main, repairs or planned maintenance, high demand, cold weather, a leak on your supply pipe, a closed valve and sharing a supply with others.</p>"
+    },
+    {
+      "h2": "What does the water company have to provide?",
+      "html": "<p>Under the guaranteed standard, a water company must provide a minimum of 7 metres static head, about 0.7 bar, measured in its communication pipe, which is the section from the main to your outside stop valve. The Consumer Council for Water (CCW) notes that many companies aim for more, typically at least 10 metres (about 1 bar). If pressure falls below the standard on repeated occasions the company may owe a payment, with exceptions such as drought or essential maintenance. The rules and amounts are set by Ofwat and the water company, so check your company's current scheme and time limits before you claim.</p><p>The company has no obligation to meet a pressure standard inside your own private supply pipe or home. That is why it matters to separate your plumbing from theirs. Our guide on <a href=\"/blog/who-is-responsible-for-water-pipes-uk/\">who is responsible for water pipes in the UK</a> explains the split.</p>"
+    },
+    {
+      "h2": "Keep a log and contact your water company",
+      "html": "<p>CCW advises recording when low pressure happens over a period such as two weeks and reporting it to your water company, which can visit and test your pressure. Note the date, time, which taps are affected and whether neighbours have the same problem. If the problem is the company's, you should not need to pay for a plumber to fix it. If you are not satisfied with the response, you can take it further through the complaints route set out by CCW and Ofwat.</p>"
+    },
+    {
+      "h2": "When to call a plumber",
+      "html": "<p>Call a plumber if the checks point to your side of the boundary: a partly blocked or leaking supply pipe, old corroded pipework, a faulty pressure-reducing or other valve, or a shower pump or combi boiler that is not performing. For work on your water supply in the UK, use a plumber on the WaterSafe register, and choose one carefully using our <a href=\"/choosing-a-plumber/\">guide to choosing a plumber</a>. Use our <a href=\"/find-a-plumber/\">area finder</a> to get started for your region. For a burst pipe or an uncontrolled leak, turn off the stop tap and see <a href=\"/emergency-plumbers/\">emergency plumbers</a>.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the minimum water pressure in the UK?",
+      "a": "The guaranteed standard is a minimum of 7 metres static head, about 0.7 bar, in the water company's communication pipe, usually measured at your outside stop valve. Many companies aim for around 1 bar (10 metres)."
+    },
+    {
+      "q": "Is low water pressure my plumber's problem or the water company's?",
+      "a": "It depends where the fault is. The company is responsible for its network up to the outside stop valve. Your private supply pipe and the plumbing in your home are your responsibility."
+    },
+    {
+      "q": "Why is my water pressure low only at certain times?",
+      "a": "High demand at busy times, such as mornings and evenings, is a recognised cause. Keep a log of times and report it to your water company."
+    },
+    {
+      "q": "Can I fix low pressure by fitting a pump?",
+      "a": "A pump can help with a weak shower on a tank-fed system, but it will not cure a problem with the supply itself. Find the cause first and ask a qualified plumber before adding equipment."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Consumer Council for Water: Signs of low water pressure",
+      "url": "https://www.ccw.org.uk/faq/low-water-pressure/"
+    },
+    {
+      "title": "CCW: Factsheet on low pressure",
+      "url": "https://www.ccw.org.uk/app/uploads/2023/03/Factsheet-low-pressure.pdf"
+    },
+    {
+      "title": "WaterSafe: What is the minimum water pressure that a water supplier must supply?",
+      "url": "https://www.watersafe.org.uk/advice/common_plumbing_questions1/pressure/what_is_the_minimum_water_pressure_that_a_water_supplier_must_supply/"
+    }
+  ],
+  "image": {
+    "src": "https://images.unsplash.com/photo-1596394723269-b2cbca4e6313",
+    "alt": "Water drop on a brass pipe",
+    "credit": "Elimende Inagella",
+    "creditUrl": "https://unsplash.com/@elimendeinagella"
+  }
+}
